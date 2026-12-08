@@ -1178,6 +1178,14 @@ body.modal-open { overflow: hidden; }
   font-size: 11px;
 }
 
+.footer-social-note {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: #5d6a80;
+}
+
 .copyright {
   margin-top: 36px;
   text-align: center;
