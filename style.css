@@ -1084,6 +1084,102 @@ body.modal-open { overflow: hidden; }
   color: var(--muted);
 }
 
+/* ---------- 影片卡片 ---------- */
+
+.video-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  margin-top: 26px;
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  overflow: hidden;
+  background: linear-gradient(120deg, rgba(15, 23, 42, 0.92), rgba(9, 14, 26, 0.96));
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(47, 107, 255, 0.45);
+  box-shadow: 0 34px 60px -42px rgba(47, 107, 255, 0.8);
+}
+
+.video-thumb {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #0a1020;
+}
+
+.video-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.video-card:hover .video-thumb img { transform: scale(1.04); }
+
+.video-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  padding-left: 3px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.94);
+  color: #0a0f1e;
+  font-size: 15px;
+  box-shadow: 0 12px 30px -10px rgba(0, 0, 0, 0.85);
+}
+
+.video-duration {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(3, 6, 12, 0.82);
+  font-family: var(--mono);
+  font-size: 11px;
+  color: #e9efff;
+}
+
+.video-body {
+  display: grid;
+  align-content: center;
+  gap: 8px;
+  padding: 34px 38px;
+}
+
+.video-body .eyebrow { margin: 0 0 6px; font-size: 10px; }
+
+.video-title {
+  font-size: clamp(22px, 2.4vw, 30px);
+  font-weight: 900;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.video-sub { font-size: 15px; color: var(--muted); }
+
+.video-cta {
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--brand-2);
+}
+
+.video-cta i { font-style: normal; }
+
 /* ---------- 頁尾 ---------- */
 
 .site-footer {
@@ -1256,6 +1352,12 @@ body.modal-open { overflow: hidden; }
   .badge-tile { width: 136px; border-radius: 26px; margin-bottom: 14px; }
 
   .join-badge span { letter-spacing: 0.2em; }
+
+  .video-card { grid-template-columns: 1fr; }
+
+  .video-body { padding: 22px 22px 24px; }
+
+  .video-play { width: 50px; height: 50px; font-size: 13px; }
 }
 
 @media (max-width: 720px) {

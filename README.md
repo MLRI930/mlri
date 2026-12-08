@@ -11,7 +11,8 @@ mlri/
 ├── script.js       # 選單 / 入場動畫 / 審核彈窗 / 複製邀請連結
 ├── favicon.svg     # 分頁圖示
 └── assets/
-    └── logo.jpg    # 伺服器圖標（1024×1024）
+    ├── logo.jpg         # 伺服器圖標（1024×1024）
+    └── video-cover.jpg  # B 站影片封面（卡片縮圖）
 ```
 
 ## 修改邀請連結
