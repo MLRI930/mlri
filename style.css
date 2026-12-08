@@ -1210,6 +1210,8 @@ body.modal-open { overflow: hidden; }
 
   .section-head { margin-bottom: 38px; }
 
+  #about .lead { font-size: 15px; text-wrap: normal; }
+
   .hero { padding: 48px 0 56px; }
 
   .hero h1 { font-size: clamp(56px, 16vw, 84px); }
