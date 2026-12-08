@@ -881,6 +881,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 .hint b { color: var(--brand-2); font-weight: 700; }
 
+.br-mobile { display: none; }
+
 /* 加入區的審核流程概要 */
 .join-steps {
   display: flex;
@@ -1233,6 +1235,10 @@ body.modal-open { overflow: hidden; }
   .rule-card::after { font-size: 88px; bottom: -20px; }
 
   .join-card { padding: 34px 24px; border-radius: 26px; }
+
+  .br-mobile { display: inline; }
+
+  .join-copy > p:not(.eyebrow):not(.hint) { font-size: 15px; }
 
   .join-actions .btn { flex: 1 1 auto; }
 
